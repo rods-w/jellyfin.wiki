@@ -29,7 +29,7 @@ Para baixar basta informar o comando com a url ao lado. Exemplo: <br>
  - Impressoras
  - Sistemas
  - Treinamentos
-Para isso, basta criar os diretórios com o comando: **mkdir nome_da_pasta**
+Para isso, basta criar os diretórios com o comando: `mkdir nome_da_pasta`
 Após isso, basta baixar todos os vídeos com o **yt-dlp**
 
 Por fim, acesse o Jellyfin via IP, no navegador web, e no Menu procure por Administração e em seguida Painel. Aqui, você encontra o Menu Bibliotecas, onde você poderá criar os diretórios na interface gráfica e informar o local das pastas que contém os arquivos que deseja liberar para acesso.
